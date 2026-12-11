@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Vishalpotare/Leetcode/tree/master/0001-two-sum) |
+| [0088-merge-sorted-array](https://github.com/Vishalpotare/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0349-intersection-of-two-arrays](https://github.com/Vishalpotare/Leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0414-third-maximum-number](https://github.com/Vishalpotare/Leetcode/tree/master/0414-third-maximum-number) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Vishalpotare/Leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -19,6 +20,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0088-merge-sorted-array](https://github.com/Vishalpotare/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0349-intersection-of-two-arrays](https://github.com/Vishalpotare/Leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0414-third-maximum-number](https://github.com/Vishalpotare/Leetcode/tree/master/0414-third-maximum-number) |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/Vishalpotare/Leetcode/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
@@ -34,6 +36,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0088-merge-sorted-array](https://github.com/Vishalpotare/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0349-intersection-of-two-arrays](https://github.com/Vishalpotare/Leetcode/tree/master/0349-intersection-of-two-arrays) |
 ## Binary Search
 |  |
