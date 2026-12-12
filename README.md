@@ -43,6 +43,7 @@
 | [2469-convert-the-temperature](https://github.com/Vishalpotare/Leetcode/tree/master/2469-convert-the-temperature) |
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/Vishalpotare/Leetcode/tree/master/3190-find-minimum-operations-to-make-all-elements-divisible-by-three) |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/Vishalpotare/Leetcode/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
+| [3516-find-closest-person](https://github.com/Vishalpotare/Leetcode/tree/master/3516-find-closest-person) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/Vishalpotare/Leetcode/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Vishalpotare/Leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3945-digit-frequency-score](https://github.com/Vishalpotare/Leetcode/tree/master/3945-digit-frequency-score) |
