@@ -15,12 +15,14 @@
 | [2164-sort-even-and-odd-indices-independently](https://github.com/Vishalpotare/Leetcode/tree/master/2164-sort-even-and-odd-indices-independently) |
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/Vishalpotare/Leetcode/tree/master/3190-find-minimum-operations-to-make-all-elements-divisible-by-three) |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/Vishalpotare/Leetcode/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
+| [3668-restore-finishing-order](https://github.com/Vishalpotare/Leetcode/tree/master/3668-restore-finishing-order) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Vishalpotare/Leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Vishalpotare/Leetcode/tree/master/0001-two-sum) |
 | [0349-intersection-of-two-arrays](https://github.com/Vishalpotare/Leetcode/tree/master/0349-intersection-of-two-arrays) |
+| [3668-restore-finishing-order](https://github.com/Vishalpotare/Leetcode/tree/master/3668-restore-finishing-order) |
 | [3945-digit-frequency-score](https://github.com/Vishalpotare/Leetcode/tree/master/3945-digit-frequency-score) |
 ## Sorting
 |  |
