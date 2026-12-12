@@ -11,6 +11,7 @@
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Vishalpotare/Leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1480-running-sum-of-1d-array](https://github.com/Vishalpotare/Leetcode/tree/master/1480-running-sum-of-1d-array) |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/Vishalpotare/Leetcode/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
+| [1512-number-of-good-pairs](https://github.com/Vishalpotare/Leetcode/tree/master/1512-number-of-good-pairs) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/Vishalpotare/Leetcode/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2164-sort-even-and-odd-indices-independently](https://github.com/Vishalpotare/Leetcode/tree/master/2164-sort-even-and-odd-indices-independently) |
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/Vishalpotare/Leetcode/tree/master/3190-find-minimum-operations-to-make-all-elements-divisible-by-three) |
@@ -22,6 +23,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/Vishalpotare/Leetcode/tree/master/0001-two-sum) |
 | [0349-intersection-of-two-arrays](https://github.com/Vishalpotare/Leetcode/tree/master/0349-intersection-of-two-arrays) |
+| [1512-number-of-good-pairs](https://github.com/Vishalpotare/Leetcode/tree/master/1512-number-of-good-pairs) |
 | [3668-restore-finishing-order](https://github.com/Vishalpotare/Leetcode/tree/master/3668-restore-finishing-order) |
 | [3945-digit-frequency-score](https://github.com/Vishalpotare/Leetcode/tree/master/3945-digit-frequency-score) |
 ## Sorting
@@ -42,6 +44,7 @@
 | ------- |
 | [0172-factorial-trailing-zeroes](https://github.com/Vishalpotare/Leetcode/tree/master/0172-factorial-trailing-zeroes) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Vishalpotare/Leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
+| [1512-number-of-good-pairs](https://github.com/Vishalpotare/Leetcode/tree/master/1512-number-of-good-pairs) |
 | [2469-convert-the-temperature](https://github.com/Vishalpotare/Leetcode/tree/master/2469-convert-the-temperature) |
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/Vishalpotare/Leetcode/tree/master/3190-find-minimum-operations-to-make-all-elements-divisible-by-three) |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/Vishalpotare/Leetcode/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
@@ -75,4 +78,8 @@
 |  |
 | ------- |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/Vishalpotare/Leetcode/tree/master/3658-gcd-of-odd-and-even-sums) |
+## Counting
+|  |
+| ------- |
+| [1512-number-of-good-pairs](https://github.com/Vishalpotare/Leetcode/tree/master/1512-number-of-good-pairs) |
 <!---LeetCode Topics End-->
