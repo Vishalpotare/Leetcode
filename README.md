@@ -12,6 +12,7 @@
 | [1480-running-sum-of-1d-array](https://github.com/Vishalpotare/Leetcode/tree/master/1480-running-sum-of-1d-array) |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/Vishalpotare/Leetcode/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
 | [2164-sort-even-and-odd-indices-independently](https://github.com/Vishalpotare/Leetcode/tree/master/2164-sort-even-and-odd-indices-independently) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Vishalpotare/Leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Hash Table
 |  |
 | ------- |
@@ -25,6 +26,7 @@
 | [0414-third-maximum-number](https://github.com/Vishalpotare/Leetcode/tree/master/0414-third-maximum-number) |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/Vishalpotare/Leetcode/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
 | [2164-sort-even-and-odd-indices-independently](https://github.com/Vishalpotare/Leetcode/tree/master/2164-sort-even-and-odd-indices-independently) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Vishalpotare/Leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -34,6 +36,7 @@
 | ------- |
 | [0172-factorial-trailing-zeroes](https://github.com/Vishalpotare/Leetcode/tree/master/0172-factorial-trailing-zeroes) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Vishalpotare/Leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Vishalpotare/Leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Two Pointers
 |  |
 | ------- |
@@ -43,4 +46,8 @@
 |  |
 | ------- |
 | [0349-intersection-of-two-arrays](https://github.com/Vishalpotare/Leetcode/tree/master/0349-intersection-of-two-arrays) |
+## Greedy
+|  |
+| ------- |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Vishalpotare/Leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 <!---LeetCode Topics End-->
