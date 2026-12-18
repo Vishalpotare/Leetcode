@@ -16,6 +16,7 @@
 | [2149-rearrange-array-elements-by-sign](https://github.com/Vishalpotare/Leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2164-sort-even-and-odd-indices-independently](https://github.com/Vishalpotare/Leetcode/tree/master/2164-sort-even-and-odd-indices-independently) |
 | [2974-minimum-number-game](https://github.com/Vishalpotare/Leetcode/tree/master/2974-minimum-number-game) |
+| [3024-type-of-triangle](https://github.com/Vishalpotare/Leetcode/tree/master/3024-type-of-triangle) |
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/Vishalpotare/Leetcode/tree/master/3190-find-minimum-operations-to-make-all-elements-divisible-by-three) |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/Vishalpotare/Leetcode/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
 | [3668-restore-finishing-order](https://github.com/Vishalpotare/Leetcode/tree/master/3668-restore-finishing-order) |
@@ -37,6 +38,7 @@
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/Vishalpotare/Leetcode/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
 | [2164-sort-even-and-odd-indices-independently](https://github.com/Vishalpotare/Leetcode/tree/master/2164-sort-even-and-odd-indices-independently) |
 | [2974-minimum-number-game](https://github.com/Vishalpotare/Leetcode/tree/master/2974-minimum-number-game) |
+| [3024-type-of-triangle](https://github.com/Vishalpotare/Leetcode/tree/master/3024-type-of-triangle) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Vishalpotare/Leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Prefix Sum
 |  |
@@ -56,6 +58,7 @@
 | [2469-convert-the-temperature](https://github.com/Vishalpotare/Leetcode/tree/master/2469-convert-the-temperature) |
 | [2481-minimum-cuts-to-divide-a-circle](https://github.com/Vishalpotare/Leetcode/tree/master/2481-minimum-cuts-to-divide-a-circle) |
 | [2769-find-the-maximum-achievable-number](https://github.com/Vishalpotare/Leetcode/tree/master/2769-find-the-maximum-achievable-number) |
+| [3024-type-of-triangle](https://github.com/Vishalpotare/Leetcode/tree/master/3024-type-of-triangle) |
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/Vishalpotare/Leetcode/tree/master/3190-find-minimum-operations-to-make-all-elements-divisible-by-three) |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/Vishalpotare/Leetcode/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
 | [3516-find-closest-person](https://github.com/Vishalpotare/Leetcode/tree/master/3516-find-closest-person) |
@@ -115,4 +118,8 @@
 |  |
 | ------- |
 | [2481-minimum-cuts-to-divide-a-circle](https://github.com/Vishalpotare/Leetcode/tree/master/2481-minimum-cuts-to-divide-a-circle) |
+## Polygons
+|  |
+| ------- |
+| [3024-type-of-triangle](https://github.com/Vishalpotare/Leetcode/tree/master/3024-type-of-triangle) |
 <!---LeetCode Topics End-->
