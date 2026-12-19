@@ -110,6 +110,7 @@
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/Vishalpotare/Leetcode/tree/master/0231-power-of-two) |
+| [0693-binary-number-with-alternating-bits](https://github.com/Vishalpotare/Leetcode/tree/master/0693-binary-number-with-alternating-bits) |
 ## Recursion
 |  |
 | ------- |
