@@ -58,6 +58,7 @@
 | [2469-convert-the-temperature](https://github.com/Vishalpotare/Leetcode/tree/master/2469-convert-the-temperature) |
 | [2481-minimum-cuts-to-divide-a-circle](https://github.com/Vishalpotare/Leetcode/tree/master/2481-minimum-cuts-to-divide-a-circle) |
 | [2525-categorize-box-according-to-criteria](https://github.com/Vishalpotare/Leetcode/tree/master/2525-categorize-box-according-to-criteria) |
+| [2582-pass-the-pillow](https://github.com/Vishalpotare/Leetcode/tree/master/2582-pass-the-pillow) |
 | [2769-find-the-maximum-achievable-number](https://github.com/Vishalpotare/Leetcode/tree/master/2769-find-the-maximum-achievable-number) |
 | [2806-account-balance-after-rounded-purchase](https://github.com/Vishalpotare/Leetcode/tree/master/2806-account-balance-after-rounded-purchase) |
 | [3024-type-of-triangle](https://github.com/Vishalpotare/Leetcode/tree/master/3024-type-of-triangle) |
@@ -93,6 +94,7 @@
 | [1688-count-of-matches-in-tournament](https://github.com/Vishalpotare/Leetcode/tree/master/1688-count-of-matches-in-tournament) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/Vishalpotare/Leetcode/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Vishalpotare/Leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
+| [2582-pass-the-pillow](https://github.com/Vishalpotare/Leetcode/tree/master/2582-pass-the-pillow) |
 | [2974-minimum-number-game](https://github.com/Vishalpotare/Leetcode/tree/master/2974-minimum-number-game) |
 ## Number Theory
 |  |
