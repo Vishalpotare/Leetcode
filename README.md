@@ -21,6 +21,7 @@
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/Vishalpotare/Leetcode/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
 | [3668-restore-finishing-order](https://github.com/Vishalpotare/Leetcode/tree/master/3668-restore-finishing-order) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Vishalpotare/Leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3925-concatenate-array-with-reverse](https://github.com/Vishalpotare/Leetcode/tree/master/3925-concatenate-array-with-reverse) |
 ## Hash Table
 |  |
 | ------- |
@@ -96,6 +97,7 @@
 | [2149-rearrange-array-elements-by-sign](https://github.com/Vishalpotare/Leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2582-pass-the-pillow](https://github.com/Vishalpotare/Leetcode/tree/master/2582-pass-the-pillow) |
 | [2974-minimum-number-game](https://github.com/Vishalpotare/Leetcode/tree/master/2974-minimum-number-game) |
+| [3925-concatenate-array-with-reverse](https://github.com/Vishalpotare/Leetcode/tree/master/3925-concatenate-array-with-reverse) |
 ## Number Theory
 |  |
 | ------- |
