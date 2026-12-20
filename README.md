@@ -12,6 +12,7 @@
 | [1480-running-sum-of-1d-array](https://github.com/Vishalpotare/Leetcode/tree/master/1480-running-sum-of-1d-array) |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/Vishalpotare/Leetcode/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
 | [1512-number-of-good-pairs](https://github.com/Vishalpotare/Leetcode/tree/master/1512-number-of-good-pairs) |
+| [1929-concatenation-of-array](https://github.com/Vishalpotare/Leetcode/tree/master/1929-concatenation-of-array) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/Vishalpotare/Leetcode/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Vishalpotare/Leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2164-sort-even-and-odd-indices-independently](https://github.com/Vishalpotare/Leetcode/tree/master/2164-sort-even-and-odd-indices-independently) |
@@ -93,6 +94,7 @@
 |  |
 | ------- |
 | [1688-count-of-matches-in-tournament](https://github.com/Vishalpotare/Leetcode/tree/master/1688-count-of-matches-in-tournament) |
+| [1929-concatenation-of-array](https://github.com/Vishalpotare/Leetcode/tree/master/1929-concatenation-of-array) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/Vishalpotare/Leetcode/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Vishalpotare/Leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2582-pass-the-pillow](https://github.com/Vishalpotare/Leetcode/tree/master/2582-pass-the-pillow) |
