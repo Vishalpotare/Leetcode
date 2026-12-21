@@ -53,6 +53,7 @@
 | [0172-factorial-trailing-zeroes](https://github.com/Vishalpotare/Leetcode/tree/master/0172-factorial-trailing-zeroes) |
 | [0231-power-of-two](https://github.com/Vishalpotare/Leetcode/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/Vishalpotare/Leetcode/tree/master/0326-power-of-three) |
+| [0507-perfect-number](https://github.com/Vishalpotare/Leetcode/tree/master/0507-perfect-number) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Vishalpotare/Leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1323-maximum-69-number](https://github.com/Vishalpotare/Leetcode/tree/master/1323-maximum-69-number) |
 | [1512-number-of-good-pairs](https://github.com/Vishalpotare/Leetcode/tree/master/1512-number-of-good-pairs) |
