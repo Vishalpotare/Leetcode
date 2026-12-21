@@ -53,6 +53,7 @@
 | [0172-factorial-trailing-zeroes](https://github.com/Vishalpotare/Leetcode/tree/master/0172-factorial-trailing-zeroes) |
 | [0231-power-of-two](https://github.com/Vishalpotare/Leetcode/tree/master/0231-power-of-two) |
 | [0263-ugly-number](https://github.com/Vishalpotare/Leetcode/tree/master/0263-ugly-number) |
+| [0292-nim-game](https://github.com/Vishalpotare/Leetcode/tree/master/0292-nim-game) |
 | [0326-power-of-three](https://github.com/Vishalpotare/Leetcode/tree/master/0326-power-of-three) |
 | [0507-perfect-number](https://github.com/Vishalpotare/Leetcode/tree/master/0507-perfect-number) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Vishalpotare/Leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -141,4 +142,24 @@
 | ------- |
 | [0190-reverse-bits](https://github.com/Vishalpotare/Leetcode/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/Vishalpotare/Leetcode/tree/master/0191-number-of-1-bits) |
+## Brainteaser
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/Vishalpotare/Leetcode/tree/master/0292-nim-game) |
+## Minimax
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/Vishalpotare/Leetcode/tree/master/0292-nim-game) |
+## Game Theory
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/Vishalpotare/Leetcode/tree/master/0292-nim-game) |
+## Nim Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/Vishalpotare/Leetcode/tree/master/0292-nim-game) |
+## Impartial Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/Vishalpotare/Leetcode/tree/master/0292-nim-game) |
 <!---LeetCode Topics End-->
