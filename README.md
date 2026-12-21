@@ -52,6 +52,7 @@
 | [0007-reverse-integer](https://github.com/Vishalpotare/Leetcode/tree/master/0007-reverse-integer) |
 | [0172-factorial-trailing-zeroes](https://github.com/Vishalpotare/Leetcode/tree/master/0172-factorial-trailing-zeroes) |
 | [0231-power-of-two](https://github.com/Vishalpotare/Leetcode/tree/master/0231-power-of-two) |
+| [0263-ugly-number](https://github.com/Vishalpotare/Leetcode/tree/master/0263-ugly-number) |
 | [0326-power-of-three](https://github.com/Vishalpotare/Leetcode/tree/master/0326-power-of-three) |
 | [0507-perfect-number](https://github.com/Vishalpotare/Leetcode/tree/master/0507-perfect-number) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Vishalpotare/Leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
