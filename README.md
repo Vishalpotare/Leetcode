@@ -118,6 +118,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0191-number-of-1-bits](https://github.com/Vishalpotare/Leetcode/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/Vishalpotare/Leetcode/tree/master/0231-power-of-two) |
 | [0693-binary-number-with-alternating-bits](https://github.com/Vishalpotare/Leetcode/tree/master/0693-binary-number-with-alternating-bits) |
 ## Recursion
@@ -133,4 +134,8 @@
 |  |
 | ------- |
 | [3024-type-of-triangle](https://github.com/Vishalpotare/Leetcode/tree/master/3024-type-of-triangle) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0191-number-of-1-bits](https://github.com/Vishalpotare/Leetcode/tree/master/0191-number-of-1-bits) |
 <!---LeetCode Topics End-->
