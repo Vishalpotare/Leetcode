@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Vishalpotare/Leetcode/tree/master/0001-two-sum) |
+| [0053-maximum-subarray](https://github.com/Vishalpotare/Leetcode/tree/master/0053-maximum-subarray) |
 | [0088-merge-sorted-array](https://github.com/Vishalpotare/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0349-intersection-of-two-arrays](https://github.com/Vishalpotare/Leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0414-third-maximum-number](https://github.com/Vishalpotare/Leetcode/tree/master/0414-third-maximum-number) |
@@ -140,6 +141,7 @@
 ## Divide and Conquer
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/Vishalpotare/Leetcode/tree/master/0053-maximum-subarray) |
 | [0190-reverse-bits](https://github.com/Vishalpotare/Leetcode/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/Vishalpotare/Leetcode/tree/master/0191-number-of-1-bits) |
 ## Brainteaser
@@ -162,4 +164,8 @@
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/Vishalpotare/Leetcode/tree/master/0292-nim-game) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/Vishalpotare/Leetcode/tree/master/0053-maximum-subarray) |
 <!---LeetCode Topics End-->
