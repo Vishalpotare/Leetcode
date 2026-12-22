@@ -11,6 +11,7 @@
 | [0287-find-the-duplicate-number](https://github.com/Vishalpotare/Leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Vishalpotare/Leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0414-third-maximum-number](https://github.com/Vishalpotare/Leetcode/tree/master/0414-third-maximum-number) |
+| [0724-find-pivot-index](https://github.com/Vishalpotare/Leetcode/tree/master/0724-find-pivot-index) |
 | [0977-squares-of-a-sorted-array](https://github.com/Vishalpotare/Leetcode/tree/master/0977-squares-of-a-sorted-array) |
 | [1051-height-checker](https://github.com/Vishalpotare/Leetcode/tree/master/1051-height-checker) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Vishalpotare/Leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -52,6 +53,7 @@
 ## Prefix Sum
 |  |
 | ------- |
+| [0724-find-pivot-index](https://github.com/Vishalpotare/Leetcode/tree/master/0724-find-pivot-index) |
 | [1480-running-sum-of-1d-array](https://github.com/Vishalpotare/Leetcode/tree/master/1480-running-sum-of-1d-array) |
 ## Math
 |  |
