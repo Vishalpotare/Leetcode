@@ -7,6 +7,7 @@
 | [0001-two-sum](https://github.com/Vishalpotare/Leetcode/tree/master/0001-two-sum) |
 | [0053-maximum-subarray](https://github.com/Vishalpotare/Leetcode/tree/master/0053-maximum-subarray) |
 | [0088-merge-sorted-array](https://github.com/Vishalpotare/Leetcode/tree/master/0088-merge-sorted-array) |
+| [0152-maximum-product-subarray](https://github.com/Vishalpotare/Leetcode/tree/master/0152-maximum-product-subarray) |
 | [0349-intersection-of-two-arrays](https://github.com/Vishalpotare/Leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0414-third-maximum-number](https://github.com/Vishalpotare/Leetcode/tree/master/0414-third-maximum-number) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Vishalpotare/Leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -168,4 +169,5 @@
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/Vishalpotare/Leetcode/tree/master/0053-maximum-subarray) |
+| [0152-maximum-product-subarray](https://github.com/Vishalpotare/Leetcode/tree/master/0152-maximum-product-subarray) |
 <!---LeetCode Topics End-->
