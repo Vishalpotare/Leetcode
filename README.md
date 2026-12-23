@@ -6,6 +6,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/Vishalpotare/Leetcode/tree/master/0001-two-sum) |
 | [0053-maximum-subarray](https://github.com/Vishalpotare/Leetcode/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/Vishalpotare/Leetcode/tree/master/0055-jump-game) |
 | [0088-merge-sorted-array](https://github.com/Vishalpotare/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0152-maximum-product-subarray](https://github.com/Vishalpotare/Leetcode/tree/master/0152-maximum-product-subarray) |
 | [0287-find-the-duplicate-number](https://github.com/Vishalpotare/Leetcode/tree/master/0287-find-the-duplicate-number) |
@@ -99,6 +100,7 @@
 ## Greedy
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/Vishalpotare/Leetcode/tree/master/0055-jump-game) |
 | [1323-maximum-69-number](https://github.com/Vishalpotare/Leetcode/tree/master/1323-maximum-69-number) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Vishalpotare/Leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## String
@@ -180,6 +182,7 @@
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/Vishalpotare/Leetcode/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/Vishalpotare/Leetcode/tree/master/0055-jump-game) |
 | [0152-maximum-product-subarray](https://github.com/Vishalpotare/Leetcode/tree/master/0152-maximum-product-subarray) |
 ## Pigeonhole Principle
 |  |
