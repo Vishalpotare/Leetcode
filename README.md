@@ -90,6 +90,7 @@
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/Vishalpotare/Leetcode/tree/master/0088-merge-sorted-array) |
+| [0151-reverse-words-in-a-string](https://github.com/Vishalpotare/Leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0287-find-the-duplicate-number](https://github.com/Vishalpotare/Leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Vishalpotare/Leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0977-squares-of-a-sorted-array](https://github.com/Vishalpotare/Leetcode/tree/master/0977-squares-of-a-sorted-array) |
@@ -110,6 +111,7 @@
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Vishalpotare/Leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0151-reverse-words-in-a-string](https://github.com/Vishalpotare/Leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/Vishalpotare/Leetcode/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [3110-score-of-a-string](https://github.com/Vishalpotare/Leetcode/tree/master/3110-score-of-a-string) |
 ## Simulation
