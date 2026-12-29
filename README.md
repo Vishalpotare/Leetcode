@@ -24,6 +24,7 @@
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/Vishalpotare/Leetcode/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Vishalpotare/Leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2164-sort-even-and-odd-indices-independently](https://github.com/Vishalpotare/Leetcode/tree/master/2164-sort-even-and-odd-indices-independently) |
+| [2942-find-words-containing-character](https://github.com/Vishalpotare/Leetcode/tree/master/2942-find-words-containing-character) |
 | [2974-minimum-number-game](https://github.com/Vishalpotare/Leetcode/tree/master/2974-minimum-number-game) |
 | [3024-type-of-triangle](https://github.com/Vishalpotare/Leetcode/tree/master/3024-type-of-triangle) |
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/Vishalpotare/Leetcode/tree/master/3190-find-minimum-operations-to-make-all-elements-divisible-by-three) |
@@ -113,6 +114,7 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/Vishalpotare/Leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0151-reverse-words-in-a-string](https://github.com/Vishalpotare/Leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/Vishalpotare/Leetcode/tree/master/2011-final-value-of-variable-after-performing-operations) |
+| [2942-find-words-containing-character](https://github.com/Vishalpotare/Leetcode/tree/master/2942-find-words-containing-character) |
 | [3110-score-of-a-string](https://github.com/Vishalpotare/Leetcode/tree/master/3110-score-of-a-string) |
 | [3498-reverse-degree-of-a-string](https://github.com/Vishalpotare/Leetcode/tree/master/3498-reverse-degree-of-a-string) |
 ## Simulation
